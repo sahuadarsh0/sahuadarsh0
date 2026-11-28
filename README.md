@@ -30,11 +30,11 @@ Outside work, I debug compiler leaks, media pipeline edge cases, and rendering b
 ### Recent Contributions
 
 <!-- oss-activity:start -->
+- [**Kotlin/dataframe#2279**](https://github.com/Kotlin/dataframe/pull/2279) &nbsp;`open`&nbsp; — Preserve NULL entries in JDBC SQL ARRAY columns
+- [**Kotlin/dokka#4645**](https://github.com/Kotlin/dokka/pull/4645) &nbsp;`open`&nbsp; — Avoid overwriting KDoc section links with child tag links
 - [**MetrolistGroup/Metrolist#5437**](https://github.com/MetrolistGroup/Metrolist/pull/5437) &nbsp;`merged`&nbsp; — fix(android): sync YouTube history when loading statistics
 - [**chrisbanes/haze#1959**](https://github.com/chrisbanes/haze/pull/1959) &nbsp;`merged`&nbsp; — Preserve Backdrop fallback preparation in merged Glass clusters
 - [**chrisbanes/haze#1954**](https://github.com/chrisbanes/haze/pull/1954) &nbsp;`merged`&nbsp; — Skip preparing merged Glass clusters when no source is available
-- [**skydoves/landscapist#1053**](https://github.com/skydoves/landscapist/pull/1053) &nbsp;`open`&nbsp; — Avoid replacing app-registered SingletonImageLoader factory in coil3
-- [**skydoves/landscapist#1052**](https://github.com/skydoves/landscapist/pull/1052) &nbsp;`open`&nbsp; — Map ContentScale to Coil Scale in coil3 CoilImage
 <!-- oss-activity:end -->
 
 <br />
