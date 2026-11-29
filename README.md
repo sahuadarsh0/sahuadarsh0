@@ -30,11 +30,11 @@ Outside work, I debug compiler leaks, media pipeline edge cases, and rendering b
 ### Recent Contributions
 
 <!-- oss-activity:start -->
-- [**MetrolistGroup/Metrolist#5491**](https://github.com/MetrolistGroup/Metrolist/pull/5491) &nbsp;`open`&nbsp; — fix(ui): align Auto playlists subtext with section heading
-- [**MetrolistGroup/Metrolist#5490**](https://github.com/MetrolistGroup/Metrolist/pull/5490) &nbsp;`open`&nbsp; — fix(ui): match heights of update info detail tiles
-- [**MetrolistGroup/Metrolist#5489**](https://github.com/MetrolistGroup/Metrolist/pull/5489) &nbsp;`open`&nbsp; — fix(ui): keep sleep timer dialog state frozen while dismissing
-- [**MetrolistGroup/Metrolist#5487**](https://github.com/MetrolistGroup/Metrolist/pull/5487) &nbsp;`open`&nbsp; — fix(ui): show current mute state on Listen Together guest volume icons
-- [**MetrolistGroup/Metrolist#5478**](https://github.com/MetrolistGroup/Metrolist/pull/5478) &nbsp;`merged`&nbsp; — fix(ui): skip redundant swipe toast when removing playlist songs
+- [**bumptech/glide#5865**](https://github.com/bumptech/glide/pull/5865) &nbsp;`open`&nbsp; — Avoid completing SizeObserver during Compose intrinsic measurements
+- [**google/gson#3197**](https://github.com/google/gson/pull/3197) &nbsp;`open`&nbsp; — Wrap java.time validation errors in JsonSyntaxException
+- [**cashapp/misk#4067**](https://github.com/cashapp/misk/pull/4067) &nbsp;`open`&nbsp; — fix(misk): return 400 when request body unmarshals to null for non-null @Re…
+- [**stripe/stripe-android#15464**](https://github.com/stripe/stripe-android/pull/15464) &nbsp;`open`&nbsp; — Pass isLiveMode directly to IntentFirstConfirmationInterceptor
+- [**Kotlin/multik#372**](https://github.com/Kotlin/multik/pull/372) &nbsp;`open`&nbsp; — fix: advance index iterator in reduceMultiIndexed (#369)
 <!-- oss-activity:end -->
 
 <br />
