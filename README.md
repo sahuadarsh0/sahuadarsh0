@@ -30,11 +30,11 @@ Outside work, I debug compiler leaks, media pipeline edge cases, and rendering b
 ### Recent Contributions
 
 <!-- oss-activity:start -->
-- [**Kotlin/dataframe#2279**](https://github.com/Kotlin/dataframe/pull/2279) &nbsp;`open`&nbsp; — Preserve NULL entries in JDBC SQL ARRAY columns
-- [**Kotlin/dokka#4645**](https://github.com/Kotlin/dokka/pull/4645) &nbsp;`open`&nbsp; — Avoid overwriting KDoc section links with child tag links
-- [**MetrolistGroup/Metrolist#5437**](https://github.com/MetrolistGroup/Metrolist/pull/5437) &nbsp;`merged`&nbsp; — fix(android): sync YouTube history when loading statistics
-- [**chrisbanes/haze#1959**](https://github.com/chrisbanes/haze/pull/1959) &nbsp;`merged`&nbsp; — Preserve Backdrop fallback preparation in merged Glass clusters
-- [**chrisbanes/haze#1954**](https://github.com/chrisbanes/haze/pull/1954) &nbsp;`merged`&nbsp; — Skip preparing merged Glass clusters when no source is available
+- [**MetrolistGroup/Metrolist#5491**](https://github.com/MetrolistGroup/Metrolist/pull/5491) &nbsp;`open`&nbsp; — fix(ui): align Auto playlists subtext with section heading
+- [**MetrolistGroup/Metrolist#5490**](https://github.com/MetrolistGroup/Metrolist/pull/5490) &nbsp;`open`&nbsp; — fix(ui): match heights of update info detail tiles
+- [**MetrolistGroup/Metrolist#5489**](https://github.com/MetrolistGroup/Metrolist/pull/5489) &nbsp;`open`&nbsp; — fix(ui): keep sleep timer dialog state frozen while dismissing
+- [**MetrolistGroup/Metrolist#5487**](https://github.com/MetrolistGroup/Metrolist/pull/5487) &nbsp;`open`&nbsp; — fix(ui): show current mute state on Listen Together guest volume icons
+- [**MetrolistGroup/Metrolist#5478**](https://github.com/MetrolistGroup/Metrolist/pull/5478) &nbsp;`merged`&nbsp; — fix(ui): skip redundant swipe toast when removing playlist songs
 <!-- oss-activity:end -->
 
 <br />
