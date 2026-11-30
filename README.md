@@ -30,11 +30,11 @@ Outside work, I debug compiler leaks, media pipeline edge cases, and rendering b
 ### Recent Contributions
 
 <!-- oss-activity:start -->
-- [**bumptech/glide#5865**](https://github.com/bumptech/glide/pull/5865) &nbsp;`open`&nbsp; — Avoid completing SizeObserver during Compose intrinsic measurements
-- [**google/gson#3197**](https://github.com/google/gson/pull/3197) &nbsp;`open`&nbsp; — Wrap java.time validation errors in JsonSyntaxException
-- [**cashapp/misk#4067**](https://github.com/cashapp/misk/pull/4067) &nbsp;`open`&nbsp; — fix(misk): return 400 when request body unmarshals to null for non-null @Re…
-- [**stripe/stripe-android#15464**](https://github.com/stripe/stripe-android/pull/15464) &nbsp;`open`&nbsp; — Pass isLiveMode directly to IntentFirstConfirmationInterceptor
-- [**Kotlin/multik#372**](https://github.com/Kotlin/multik/pull/372) &nbsp;`open`&nbsp; — fix: advance index iterator in reduceMultiIndexed (#369)
+- [**MetrolistGroup/Metrolist#5520**](https://github.com/MetrolistGroup/Metrolist/pull/5520) &nbsp;`open`&nbsp; — fix(ui): restore long-press range selection in playlist and album screens
+- [**firebase/firebase-android-sdk#8876**](https://github.com/firebase/firebase-android-sdk/pull/8876) &nbsp;`open`&nbsp; — fix(transport): stop Uploader spinning on null backend and fix direct boot…
+- [**DataDog/dd-trace-java#13729**](https://github.com/DataDog/dd-trace-java/pull/13729) &nbsp;`open`&nbsp; — Instrument Pekko HTTP 2.x bindFlow server bindings
+- [**cashapp/misk#4071**](https://github.com/cashapp/misk/pull/4071) &nbsp;`open`&nbsp; — fix(misk-core): parse MediaRange case-insensitively and support quoted para…
+- [**cashapp/misk#4070**](https://github.com/cashapp/misk/pull/4070) &nbsp;`open`&nbsp; — fix(misk): apply declared Content-Type charset when marshalling String bodies
 <!-- oss-activity:end -->
 
 <br />
