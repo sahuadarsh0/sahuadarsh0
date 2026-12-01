@@ -30,11 +30,11 @@ Outside work, I debug compiler leaks, media pipeline edge cases, and rendering b
 ### Recent Contributions
 
 <!-- oss-activity:start -->
-- [**MetrolistGroup/Metrolist#5520**](https://github.com/MetrolistGroup/Metrolist/pull/5520) &nbsp;`open`&nbsp; — fix(ui): restore long-press range selection in playlist and album screens
-- [**firebase/firebase-android-sdk#8876**](https://github.com/firebase/firebase-android-sdk/pull/8876) &nbsp;`open`&nbsp; — fix(transport): stop Uploader spinning on null backend and fix direct boot…
-- [**DataDog/dd-trace-java#13729**](https://github.com/DataDog/dd-trace-java/pull/13729) &nbsp;`open`&nbsp; — Instrument Pekko HTTP 2.x bindFlow server bindings
-- [**cashapp/misk#4071**](https://github.com/cashapp/misk/pull/4071) &nbsp;`open`&nbsp; — fix(misk-core): parse MediaRange case-insensitively and support quoted para…
-- [**cashapp/misk#4070**](https://github.com/cashapp/misk/pull/4070) &nbsp;`open`&nbsp; — fix(misk): apply declared Content-Type charset when marshalling String bodies
+- [**rushiranpise/Shizuku-Next#308**](https://github.com/rushiranpise/Shizuku-Next/pull/308) &nbsp;`open`&nbsp; — fix(firewall): prune uninstalled apps so the firewall can be turned off
+- [**RevenueCat/purchases-android#4647**](https://github.com/RevenueCat/purchases-android/pull/4647) &nbsp;`open`&nbsp; — fix(customercenter): format dates using locale medium style
+- [**cashapp/misk#4073**](https://github.com/cashapp/misk/pull/4073) &nbsp;`open`&nbsp; — fix(misk): return 400 for malformed or empty JSON request bodies
+- [**Kotlin/dokka#4651**](https://github.com/Kotlin/dokka/pull/4651) &nbsp;`open`&nbsp; — Resolve Javadoc links to Object methods on interfaces
+- [**androidx/media#3604**](https://github.com/androidx/media/pull/3604) &nbsp;`open`&nbsp; — Keep remaining ads in current group when skipping ad with enforcement disabled
 <!-- oss-activity:end -->
 
 <br />
