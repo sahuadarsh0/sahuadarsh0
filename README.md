@@ -30,11 +30,11 @@ Outside work, I debug compiler leaks, media pipeline edge cases, and rendering b
 ### Recent Contributions
 
 <!-- oss-activity:start -->
-- [**rushiranpise/Shizuku-Next#308**](https://github.com/rushiranpise/Shizuku-Next/pull/308) &nbsp;`open`&nbsp; — fix(firewall): prune uninstalled apps so the firewall can be turned off
-- [**RevenueCat/purchases-android#4647**](https://github.com/RevenueCat/purchases-android/pull/4647) &nbsp;`open`&nbsp; — fix(customercenter): format dates using locale medium style
-- [**cashapp/misk#4073**](https://github.com/cashapp/misk/pull/4073) &nbsp;`open`&nbsp; — fix(misk): return 400 for malformed or empty JSON request bodies
-- [**Kotlin/dokka#4651**](https://github.com/Kotlin/dokka/pull/4651) &nbsp;`open`&nbsp; — Resolve Javadoc links to Object methods on interfaces
-- [**androidx/media#3604**](https://github.com/androidx/media/pull/3604) &nbsp;`open`&nbsp; — Keep remaining ads in current group when skipping ad with enforcement disabled
+- [**JetBrains/lincheck#1053**](https://github.com/JetBrains/lincheck/pull/1053) &nbsp;`open`&nbsp; — Traverse Thread$FieldHolder in LocalObjectManager.markObjectNonLocal
+- [**google/ksp#3329**](https://github.com/google/ksp/pull/3329) &nbsp;`open`&nbsp; — Attach KSP task dependency to class output in Kotlin compile libraries
+- [**amir1376/ab-download-manager#1579**](https://github.com/amir1376/ab-download-manager/pull/1579) &nbsp;`open`&nbsp; — Handle missing storage directories when listing or writing download DB files
+- [**detekt/detekt#9934**](https://github.com/detekt/detekt/pull/9934) &nbsp;`open`&nbsp; — Fix UnusedImport false positive for Java static members imported via subclass
+- [**MetrolistGroup/Metrolist#5545**](https://github.com/MetrolistGroup/Metrolist/pull/5545) &nbsp;`merged`&nbsp; — fix(locale): preserve system fallback locales behind selected app language
 <!-- oss-activity:end -->
 
 <br />
