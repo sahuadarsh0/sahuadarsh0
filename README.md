@@ -30,11 +30,11 @@ Outside work, I debug compiler leaks, media pipeline edge cases, and rendering b
 ### Recent Contributions
 
 <!-- oss-activity:start -->
+- [**getsentry/sentry-java#6854**](https://github.com/getsentry/sentry-java/pull/6854) &nbsp;`open`&nbsp; — fix(replay): Use unique video filenames for buffered segments
+- [**getsentry/sentry-android-gradle-plugin#1527**](https://github.com/getsentry/sentry-android-gradle-plugin/pull/1527) &nbsp;`open`&nbsp; — refactor(android): remove usages of AGP internal setDisallowChanges
 - [**detekt/detekt#9943**](https://github.com/detekt/detekt/pull/9943) &nbsp;`open`&nbsp; — Fix OutdatedDocumentation flagging @param on internal/private primary const…
 - [**MetrolistGroup/Metrolist#5657**](https://github.com/MetrolistGroup/Metrolist/pull/5657) &nbsp;`open`&nbsp; — fix(android): stop recognition when leaving recognizer screen
 - [**JetBrains/lincheck#1053**](https://github.com/JetBrains/lincheck/pull/1053) &nbsp;`open`&nbsp; — Traverse Thread$FieldHolder in LocalObjectManager.markObjectNonLocal
-- [**google/ksp#3329**](https://github.com/google/ksp/pull/3329) &nbsp;`open`&nbsp; — Attach KSP task dependency to class output in Kotlin compile libraries
-- [**amir1376/ab-download-manager#1579**](https://github.com/amir1376/ab-download-manager/pull/1579) &nbsp;`open`&nbsp; — Handle missing storage directories when listing or writing download DB files
 <!-- oss-activity:end -->
 
 <br />

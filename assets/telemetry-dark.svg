@@ -7,10 +7,10 @@
   <text x="40.0" y="86" fill="#34d399" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.6">81</text>
   <text x="40.0" y="105" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="1.1">EXTERNAL PRS</text>
   <line x1="227.0" y1="56" x2="227.0" y2="108" stroke="#21262d" stroke-width="1"/>
-  <text x="243.0" y="86" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.6">34</text>
+  <text x="243.0" y="86" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.6">35</text>
   <text x="243.0" y="105" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="1.1">MERGED</text>
   <line x1="430.0" y1="56" x2="430.0" y2="108" stroke="#21262d" stroke-width="1"/>
-  <text x="446.0" y="86" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.6">36</text>
+  <text x="446.0" y="86" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.6">35</text>
   <text x="446.0" y="105" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="1.1">REPOSITORIES</text>
   <line x1="633.0" y1="56" x2="633.0" y2="108" stroke="#21262d" stroke-width="1"/>
   <text x="649.0" y="86" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.6">182</text>
@@ -39,8 +39,10 @@
   <text x="257.8" y="191.5" fill="#f4f4f5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">cashapp/misk</text>
   <rect x="355.2" y="176" width="111.8" height="24" rx="6" fill="#161b22" stroke="#2d333b" stroke-width="1"/>
   <text x="364.2" y="191.5" fill="#f4f4f5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">androidx/media</text>
-  <rect x="475.0" y="176" width="125.2" height="24" rx="6" fill="#161b22" stroke="#2d333b" stroke-width="1"/>
-  <text x="484.0" y="191.5" fill="#f4f4f5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Kotlin/dataframe</text>
-  <rect x="608.2" y="176" width="145.3" height="24" rx="6" fill="#161b22" stroke="#2d333b" stroke-width="1"/>
-  <text x="617.2" y="191.5" fill="#f4f4f5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">arkivanov/Decompose</text>
+  <rect x="475.0" y="176" width="85.0" height="24" rx="6" fill="#161b22" stroke="#2d333b" stroke-width="1"/>
+  <text x="484.0" y="191.5" fill="#f4f4f5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">google/ksp</text>
+  <rect x="568.0" y="176" width="125.2" height="24" rx="6" fill="#161b22" stroke="#2d333b" stroke-width="1"/>
+  <text x="577.0" y="191.5" fill="#f4f4f5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Kotlin/dataframe</text>
+  <rect x="701.2" y="176" width="71.6" height="24" rx="6" fill="#161b22" stroke="#2d333b" stroke-width="1"/>
+  <text x="710.2" y="191.5" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">+29 more</text>
 </svg>
