@@ -30,11 +30,11 @@ Outside work, I debug compiler leaks, media pipeline edge cases, and rendering b
 ### Recent Contributions
 
 <!-- oss-activity:start -->
+- [**MetrolistGroup/Metrolist#5754**](https://github.com/MetrolistGroup/Metrolist/pull/5754) &nbsp;`open`&nbsp; — fix(android): preserve status bar insets during top bar back transitions
+- [**getsentry/sentry-android-gradle-plugin#1529**](https://github.com/getsentry/sentry-android-gradle-plugin/pull/1529) &nbsp;`open`&nbsp; — refactor(android): remove usages of AGP internal ClassContextImpl
+- [**square/workflow-kotlin#1611**](https://github.com/square/workflow-kotlin/pull/1611) &nbsp;`open`&nbsp; — Rename internal RenderTester.expectWorkflow to expectWorkflowInternal
+- [**getsentry/sentry-android-gradle-plugin#1528**](https://github.com/getsentry/sentry-android-gradle-plugin/pull/1528) &nbsp;`open`&nbsp; — refactor(android): remove usages of com.android.builder.model.Version
 - [**getsentry/sentry-java#6854**](https://github.com/getsentry/sentry-java/pull/6854) &nbsp;`open`&nbsp; — fix(replay): Use unique video filenames for buffered segments
-- [**getsentry/sentry-android-gradle-plugin#1527**](https://github.com/getsentry/sentry-android-gradle-plugin/pull/1527) &nbsp;`open`&nbsp; — refactor(android): remove usages of AGP internal setDisallowChanges
-- [**detekt/detekt#9943**](https://github.com/detekt/detekt/pull/9943) &nbsp;`open`&nbsp; — Fix OutdatedDocumentation flagging @param on internal/private primary const…
-- [**MetrolistGroup/Metrolist#5657**](https://github.com/MetrolistGroup/Metrolist/pull/5657) &nbsp;`open`&nbsp; — fix(android): stop recognition when leaving recognizer screen
-- [**JetBrains/lincheck#1053**](https://github.com/JetBrains/lincheck/pull/1053) &nbsp;`open`&nbsp; — Traverse Thread$FieldHolder in LocalObjectManager.markObjectNonLocal
 <!-- oss-activity:end -->
 
 <br />
