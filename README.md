@@ -30,11 +30,11 @@ Outside work, I debug compiler leaks, media pipeline edge cases, and rendering b
 ### Recent Contributions
 
 <!-- oss-activity:start -->
-- [**MetrolistGroup/Metrolist#5754**](https://github.com/MetrolistGroup/Metrolist/pull/5754) &nbsp;`open`&nbsp; — fix(android): preserve status bar insets during top bar back transitions
+- [**MetrolistGroup/Metrolist#5778**](https://github.com/MetrolistGroup/Metrolist/pull/5778) &nbsp;`merged`&nbsp; — fix(auth): backfill account identity for cookie-only sessions
+- [**MetrolistGroup/Metrolist#5754**](https://github.com/MetrolistGroup/Metrolist/pull/5754) &nbsp;`merged`&nbsp; — fix(android): preserve status bar insets during top bar back transitions
 - [**getsentry/sentry-android-gradle-plugin#1529**](https://github.com/getsentry/sentry-android-gradle-plugin/pull/1529) &nbsp;`open`&nbsp; — refactor(android): remove usages of AGP internal ClassContextImpl
 - [**square/workflow-kotlin#1611**](https://github.com/square/workflow-kotlin/pull/1611) &nbsp;`open`&nbsp; — Rename internal RenderTester.expectWorkflow to expectWorkflowInternal
 - [**getsentry/sentry-android-gradle-plugin#1528**](https://github.com/getsentry/sentry-android-gradle-plugin/pull/1528) &nbsp;`open`&nbsp; — refactor(android): remove usages of com.android.builder.model.Version
-- [**getsentry/sentry-java#6854**](https://github.com/getsentry/sentry-java/pull/6854) &nbsp;`open`&nbsp; — fix(replay): Use unique video filenames for buffered segments
 <!-- oss-activity:end -->
 
 <br />
