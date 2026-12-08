@@ -4,10 +4,10 @@
   <text x="48" y="32" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.4">OPEN SOURCE TELEMETRY</text>
   <text x="824" y="32" text-anchor="end" fill="#6e7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.8">AUTO-SYNCED · GITHUB</text>
   <line x1="24" y1="44" x2="836" y2="44" stroke="#d8dee4" stroke-width="1"/>
-  <text x="40.0" y="86" fill="#059669" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.6">87</text>
+  <text x="40.0" y="86" fill="#059669" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.6">89</text>
   <text x="40.0" y="105" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="1.1">EXTERNAL PRS</text>
   <line x1="227.0" y1="56" x2="227.0" y2="108" stroke="#d8dee4" stroke-width="1"/>
-  <text x="243.0" y="86" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.6">40</text>
+  <text x="243.0" y="86" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.6">42</text>
   <text x="243.0" y="105" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="1.1">MERGED</text>
   <line x1="430.0" y1="56" x2="430.0" y2="108" stroke="#d8dee4" stroke-width="1"/>
   <text x="446.0" y="86" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.6">37</text>
@@ -16,9 +16,9 @@
   <text x="649.0" y="86" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.6">182</text>
   <text x="649.0" y="105" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="1.1">STARS EARNED</text>
   <line x1="24" y1="120" x2="836" y2="120" stroke="#d8dee4" stroke-width="1"/>
-  <rect x="36.0" y="134.0" width="483.8" height="8.0" rx="3" fill="#059669"/>
-  <rect x="522.8" y="134.0" width="145.2" height="8.0" rx="3" fill="#52525b"/>
-  <rect x="671.0" y="134.0" width="129.7" height="8.0" rx="3" fill="#b45309"/>
+  <rect x="36.0" y="134.0" width="482.5" height="8.0" rx="3" fill="#059669"/>
+  <rect x="521.5" y="134.0" width="145.8" height="8.0" rx="3" fill="#52525b"/>
+  <rect x="670.4" y="134.0" width="130.3" height="8.0" rx="3" fill="#b45309"/>
   <rect x="803.7" y="134.0" width="9.3" height="8.0" rx="3" fill="#2563eb"/>
   <rect x="816.0" y="134.0" width="8.0" height="8.0" rx="3" fill="#94a3b8"/>
   <circle cx="40.0" cy="157" r="3.5" fill="#059669"/>
