@@ -30,11 +30,11 @@ Outside work, I debug compiler leaks, media pipeline edge cases, and rendering b
 ### Recent Contributions
 
 <!-- oss-activity:start -->
+- [**MetrolistGroup/Metrolist#5968**](https://github.com/MetrolistGroup/Metrolist/pull/5968) &nbsp;`open`&nbsp; — fix(lyrics): bypass cached AI translation when requesting a new translation
 - [**ktlint/ktlint#3517**](https://github.com/ktlint/ktlint/pull/3517) &nbsp;`merged`&nbsp; — Do not add trailing comma to empty multiline collection literal
-- [**MetrolistGroup/Metrolist#5944**](https://github.com/MetrolistGroup/Metrolist/pull/5944) &nbsp;`open`&nbsp; — fix(desktop): restore Device Connect on startup while credentials are pending
+- [**MetrolistGroup/Metrolist#5944**](https://github.com/MetrolistGroup/Metrolist/pull/5944) &nbsp;`merged`&nbsp; — fix(desktop): restore Device Connect on startup while credentials are pending
 - [**detekt/detekt#9952**](https://github.com/detekt/detekt/pull/9952) &nbsp;`open`&nbsp; — Add ForbiddenReturnType rule to the style rule set
 - [**Netflix/hollow#892**](https://github.com/Netflix/hollow/pull/892) &nbsp;`open`&nbsp; — Ignore Set and Map reordering in Diff and History UIs
-- [**MetrolistGroup/Metrolist#5778**](https://github.com/MetrolistGroup/Metrolist/pull/5778) &nbsp;`merged`&nbsp; — fix(auth): backfill account identity for cookie-only sessions
 <!-- oss-activity:end -->
 
 <br />
