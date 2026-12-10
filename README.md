@@ -30,11 +30,11 @@ Outside work, I debug compiler leaks, media pipeline edge cases, and rendering b
 ### Recent Contributions
 
 <!-- oss-activity:start -->
+- [**ktlint/ktlint#3533**](https://github.com/ktlint/ktlint/pull/3533) &nbsp;`open`&nbsp; — Do not indent endregion comment after function body expression
+- [**getsentry/sentry-android-gradle-plugin#1537**](https://github.com/getsentry/sentry-android-gradle-plugin/pull/1537) &nbsp;`open`&nbsp; — refactor(auto-install): simplify install strategies and mark rules cacheable
+- [**kotest/kotest#6348**](https://github.com/kotest/kotest/pull/6348) &nbsp;`open`&nbsp; — Run kotest-property common tests on non-JVM targets
 - [**detekt/detekt#9968**](https://github.com/detekt/detekt/pull/9968) &nbsp;`open`&nbsp; — Skip strings with non-raw-string escapes in StringShouldBeRawString
 - [**google/play-services-plugins#493**](https://github.com/google/play-services-plugins/pull/493) &nbsp;`open`&nbsp; — fix(oss-licenses-plugin): resolve licenses from parent POMs
-- [**skydoves/compose-hotswan#74**](https://github.com/skydoves/compose-hotswan/pull/74) &nbsp;`open`&nbsp; — runtime: support SwitchBootstraps.typeSwitch in StackInterpreter
-- [**MetrolistGroup/Metrolist#5968**](https://github.com/MetrolistGroup/Metrolist/pull/5968) &nbsp;`merged`&nbsp; — fix(lyrics): bypass cached AI translation when requesting a new translation
-- [**ktlint/ktlint#3517**](https://github.com/ktlint/ktlint/pull/3517) &nbsp;`merged`&nbsp; — Do not add trailing comma to empty multiline collection literal
 <!-- oss-activity:end -->
 
 <br />
