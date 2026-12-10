@@ -30,11 +30,11 @@ Outside work, I debug compiler leaks, media pipeline edge cases, and rendering b
 ### Recent Contributions
 
 <!-- oss-activity:start -->
-- [**MetrolistGroup/Metrolist#5968**](https://github.com/MetrolistGroup/Metrolist/pull/5968) &nbsp;`open`&nbsp; — fix(lyrics): bypass cached AI translation when requesting a new translation
+- [**detekt/detekt#9968**](https://github.com/detekt/detekt/pull/9968) &nbsp;`open`&nbsp; — Skip strings with non-raw-string escapes in StringShouldBeRawString
+- [**google/play-services-plugins#493**](https://github.com/google/play-services-plugins/pull/493) &nbsp;`open`&nbsp; — fix(oss-licenses-plugin): resolve licenses from parent POMs
+- [**skydoves/compose-hotswan#74**](https://github.com/skydoves/compose-hotswan/pull/74) &nbsp;`open`&nbsp; — runtime: support SwitchBootstraps.typeSwitch in StackInterpreter
+- [**MetrolistGroup/Metrolist#5968**](https://github.com/MetrolistGroup/Metrolist/pull/5968) &nbsp;`merged`&nbsp; — fix(lyrics): bypass cached AI translation when requesting a new translation
 - [**ktlint/ktlint#3517**](https://github.com/ktlint/ktlint/pull/3517) &nbsp;`merged`&nbsp; — Do not add trailing comma to empty multiline collection literal
-- [**MetrolistGroup/Metrolist#5944**](https://github.com/MetrolistGroup/Metrolist/pull/5944) &nbsp;`merged`&nbsp; — fix(desktop): restore Device Connect on startup while credentials are pending
-- [**detekt/detekt#9952**](https://github.com/detekt/detekt/pull/9952) &nbsp;`open`&nbsp; — Add ForbiddenReturnType rule to the style rule set
-- [**Netflix/hollow#892**](https://github.com/Netflix/hollow/pull/892) &nbsp;`open`&nbsp; — Ignore Set and Map reordering in Diff and History UIs
 <!-- oss-activity:end -->
 
 <br />
