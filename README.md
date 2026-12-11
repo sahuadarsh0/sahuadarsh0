@@ -30,11 +30,11 @@ Outside work, I debug compiler leaks, media pipeline edge cases, and rendering b
 ### Recent Contributions
 
 <!-- oss-activity:start -->
+- [**detekt/detekt#9983**](https://github.com/detekt/detekt/pull/9983) &nbsp;`open`&nbsp; — Remove Analysis API runtime dependencies from 4 rule modules
+- [**Kotlin/multik#396**](https://github.com/Kotlin/multik/pull/396) &nbsp;`open`&nbsp; — fix: return false from Dimension.equals(null) and NDArray.equals(null)
 - [**ktlint/ktlint#3533**](https://github.com/ktlint/ktlint/pull/3533) &nbsp;`open`&nbsp; — Do not indent endregion comment after function body expression
 - [**getsentry/sentry-android-gradle-plugin#1537**](https://github.com/getsentry/sentry-android-gradle-plugin/pull/1537) &nbsp;`open`&nbsp; — refactor(auto-install): simplify install strategies and mark rules cacheable
 - [**kotest/kotest#6348**](https://github.com/kotest/kotest/pull/6348) &nbsp;`open`&nbsp; — Run kotest-property common tests on non-JVM targets
-- [**detekt/detekt#9968**](https://github.com/detekt/detekt/pull/9968) &nbsp;`open`&nbsp; — Skip strings with non-raw-string escapes in StringShouldBeRawString
-- [**google/play-services-plugins#493**](https://github.com/google/play-services-plugins/pull/493) &nbsp;`open`&nbsp; — fix(oss-licenses-plugin): resolve licenses from parent POMs
 <!-- oss-activity:end -->
 
 <br />
