@@ -5,7 +5,7 @@
 <br />
 
 Building mobile systems in **Kotlin** and **Android** at **[Lenskart](https://www.lenskart.com/)**, Bengaluru.
-Outside work, I debug compiler leaks, media pipeline edge cases, and rendering bugs across open source — and build [**wificam**](https://github.com/sahuadarsh0/wificam), a zero-cloud 4K Android-to-PC webcam and studio mic in Rust, WinUI 3, and Jetpack Compose.
+Outside work, I work on Android internals, Kotlin tooling, and [**wificam**](https://github.com/sahuadarsh0/wificam), a local 4K Android-to-PC webcam and mic built with Rust, WinUI 3, and Jetpack Compose.
 
 <p align="left">
   <a href="mailto:sahuadarsh0@gmail.com"><img src="./assets/links/email.svg" alt="Email" height="34" /></a>&nbsp;
@@ -14,28 +14,6 @@ Outside work, I debug compiler leaks, media pipeline edge cases, and rendering b
   <a href="https://stackoverflow.com/users/11467234/adarsh-sahu"><img src="./assets/links/stackoverflow.svg" alt="Stack Overflow" height="34" /></a>&nbsp;
   <a href="https://instagram.com/sahuadarsh0/"><img src="./assets/links/instagram.svg" alt="Instagram" height="34" /></a>
 </p>
-
-<br />
-
-## Open Source
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg" />
-    <img src="./assets/telemetry-dark.svg" alt="Open Source Telemetry" width="100%" />
-  </picture>
-</p>
-
-### Recent Contributions
-
-<!-- oss-activity:start -->
-- [**detekt/detekt#9983**](https://github.com/detekt/detekt/pull/9983) &nbsp;`open`&nbsp; — Remove Analysis API runtime dependencies from 4 rule modules
-- [**Kotlin/multik#396**](https://github.com/Kotlin/multik/pull/396) &nbsp;`open`&nbsp; — fix: return false from Dimension.equals(null) and NDArray.equals(null)
-- [**ktlint/ktlint#3533**](https://github.com/ktlint/ktlint/pull/3533) &nbsp;`open`&nbsp; — Do not indent endregion comment after function body expression
-- [**getsentry/sentry-android-gradle-plugin#1537**](https://github.com/getsentry/sentry-android-gradle-plugin/pull/1537) &nbsp;`open`&nbsp; — refactor(auto-install): simplify install strategies and mark rules cacheable
-- [**kotest/kotest#6348**](https://github.com/kotest/kotest/pull/6348) &nbsp;`open`&nbsp; — Run kotest-property common tests on non-JVM targets
-<!-- oss-activity:end -->
 
 <br />
 
