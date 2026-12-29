@@ -37,11 +37,11 @@ Outside work, I contribute to Android and Kotlin open-source infrastructure (`An
 ## Recent Merged OSS Work
 
 <!-- OSS_RECENT:START -->
+- **`2026-12-28`** · [**cashapp/paparazzi#2569**](https://github.com/cashapp/paparazzi/pull/2569) — Avoid zipping asset dir providers in PrepareResourcesTask
 - **`2026-12-28`** · [**Kotlin/dokka#4645**](https://github.com/Kotlin/dokka/pull/4645) — Avoid overwriting KDoc section links with child tag links
 - **`2026-12-27`** · [**detekt/detekt#10050**](https://github.com/detekt/detekt/pull/10050) — Fix MissingSuperCall on bodiless overrides and non-super receivers
 - **`2026-12-23`** · [**androidx/media#3600**](https://github.com/androidx/media/pull/3600) — Support QuickTime in24, in32, fl32, and fl64 audio sample entries
 - **`2026-12-21`** · [**MetrolistGroup/Metrolist#6401**](https://github.com/MetrolistGroup/Metrolist/pull/6401) — fix(desktop): allow Windows auto-hide taskbar when maximized
-- **`2026-12-21`** · [**detekt/detekt#9952**](https://github.com/detekt/detekt/pull/9952) — Add ForbiddenReturnType rule to the style rule set
 <!-- OSS_RECENT:END -->
 
 <br />
